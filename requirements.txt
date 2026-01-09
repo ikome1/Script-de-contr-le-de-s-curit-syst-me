@@ -1,0 +1,21 @@
+# Script de Contrôle de Sécurité Système
+# Aucune dépendance externe requise - utilise uniquement les bibliothèques standard de Python
+
+# Python 3.6+ requis
+# Modules utilisés (inclus dans Python standard):
+# - subprocess
+# - os
+# - stat
+# - json
+# - platform
+# - datetime
+# - pathlib
+# - typing
+# - sys
+# - argparse
+# - re
+# - pwd (Unix/Linux seulement)
+
+# Note: Certaines vérifications nécessitent des privilèges root
+# Utilisez: sudo python3 controle_securite.py
+
